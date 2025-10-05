@@ -1,0 +1,32 @@
+# SO / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Secretos / llaves
+.env
+*.pem *.p12 *.p8 *.jks *.keystore *.cer
+*.mobileprovision *.provisionprofile
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+.cxx/
+*.apk *.aab
+
+# iOS / Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+
+# SwiftPM / CocoaPods / Carthage
+.swiftpm/ .build/
+Pods/
+Carthage/Build/
+
+# Web / Node
+node_modules/ dist/ build/ .next/ out/ coverage/
